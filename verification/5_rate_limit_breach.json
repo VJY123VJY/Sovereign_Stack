@@ -1,0 +1,9 @@
+{
+  "scenario": "5_rate_limit_breach",
+  "status_code": 401,
+  "response": {
+    "detail": "Rate limit exceeded"
+  },
+  "duration": 0.08492326736450195,
+  "success": true
+}

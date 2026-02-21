@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "trace_id": "c5b726da-f1bd-4092-af7f-02e848c0a316",
+    "category": "failure",
+    "timestamp": "2026-02-21T05:49:45.666706+00:00Z"
+  },
+  "data": {
+    "reason": "expired"
+  }
+}

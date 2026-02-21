@@ -1,0 +1,9 @@
+{
+  "scenario": "2_expired_jwt",
+  "status_code": 401,
+  "response": {
+    "detail": "Token expired"
+  },
+  "duration": 0.04507923126220703,
+  "success": true
+}

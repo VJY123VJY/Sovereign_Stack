@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "trace_id": "78c4f127-06b3-49fc-b77e-f736ab2fa696",
+    "category": "success",
+    "timestamp": "2026-02-21T06:01:14.975662+00:00Z"
+  },
+  "data": {
+    "status": "allowed",
+    "trace_id": "78c4f127-06b3-49fc-b77e-f736ab2fa696",
+    "identity": "rate-limited-user"
+  }
+}

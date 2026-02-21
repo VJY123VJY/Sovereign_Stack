@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-02-21T06:01:15.128938+00:00Z",
+  "event_type": "request.received",
+  "source": "bridge",
+  "trace_id": "17853548-fb9b-4969-bcfd-ab075fd1b5d2",
+  "payload": {
+    "method": "POST",
+    "path": "/enforce"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-02-21T06:01:14.900588+00:00Z",
+  "event_type": "auth.success",
+  "source": "bridge",
+  "trace_id": "16fa5b8a-278f-44ff-a1c6-183ea5f23be6",
+  "payload": {
+    "sub": "rate-limited-user",
+    "nonce": "668e1de0-c9e2-4927-87fa-cf2988d88566"
+  }
+}

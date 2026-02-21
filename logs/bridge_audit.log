@@ -1,0 +1,60 @@
+2026-02-21 11:19:45,496 - INFO - Event: request.received | Trace: a91cc584-d40d-401e-a369-4479705c7b49 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:19:45,576 - INFO - Event: auth.success | Trace: a91cc584-d40d-401e-a369-4479705c7b49 | Payload: {'sub': 'service:test', 'nonce': 'a58adf07-ff4c-46b7-8795-90e1505af567'}
+2026-02-21 11:19:45,580 - INFO - Event: decision.made | Trace: a91cc584-d40d-401e-a369-4479705c7b49 | Payload: {'status': 'allowed', 'trace_id': 'a91cc584-d40d-401e-a369-4479705c7b49', 'identity': 'service:test'}
+2026-02-21 11:19:45,635 - INFO - Event: request.received | Trace: c5b726da-f1bd-4092-af7f-02e848c0a316 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:19:45,651 - INFO - Event: auth.failure | Trace: c5b726da-f1bd-4092-af7f-02e848c0a316 | Payload: {'reason': 'expired'}
+2026-02-21 11:19:45,728 - INFO - Event: request.received | Trace: 8273909c-6ff1-4fc6-b089-a7260f07652a | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:19:45,745 - INFO - Event: auth.failure | Trace: 8273909c-6ff1-4fc6-b089-a7260f07652a | Payload: {'reason': 'Signature verification failed'}
+2026-02-21 11:19:45,821 - INFO - Event: request.received | Trace: c762b5e2-dcd3-4194-8166-a1dea3557c1c | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:19:45,840 - INFO - Event: auth.success | Trace: c762b5e2-dcd3-4194-8166-a1dea3557c1c | Payload: {'sub': 'service:test', 'nonce': 'd1d8ab6a-a910-45b2-9544-7a65557581ac'}
+2026-02-21 11:19:45,855 - INFO - Event: decision.made | Trace: c762b5e2-dcd3-4194-8166-a1dea3557c1c | Payload: {'status': 'allowed', 'trace_id': 'c762b5e2-dcd3-4194-8166-a1dea3557c1c', 'identity': 'service:test'}
+2026-02-21 11:19:45,875 - INFO - Event: request.received | Trace: 0ed4d02a-cc65-4b2b-a944-bcfeca043619 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:19:45,903 - INFO - Event: auth.failure | Trace: 0ed4d02a-cc65-4b2b-a944-bcfeca043619 | Payload: {'reason': 'Replay attempt detected (nonce reuse)'}
+2026-02-21 11:19:45,948 - INFO - Event: request.received | Trace: be9ebc9f-37a9-4918-9ea0-7cabfb97a13a | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:19:45,951 - INFO - Event: auth.success | Trace: be9ebc9f-37a9-4918-9ea0-7cabfb97a13a | Payload: {'sub': 'rate-limited-user', 'nonce': 'd6335645-4f2d-4a5b-8bb8-41d07ea1c2aa'}
+2026-02-21 11:19:45,978 - INFO - Event: decision.made | Trace: be9ebc9f-37a9-4918-9ea0-7cabfb97a13a | Payload: {'status': 'allowed', 'trace_id': 'be9ebc9f-37a9-4918-9ea0-7cabfb97a13a', 'identity': 'rate-limited-user'}
+2026-02-21 11:19:45,997 - INFO - Event: request.received | Trace: ef8fc309-5e57-42e5-9070-1406b6b8259a | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:19:46,010 - INFO - Event: auth.failure | Trace: ef8fc309-5e57-42e5-9070-1406b6b8259a | Payload: {'reason': 'Replay attempt detected (nonce reuse)'}
+2026-02-21 11:19:46,028 - INFO - Event: request.received | Trace: 25b4bb9a-a34d-4dae-8e39-844727cafff3 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:19:46,032 - INFO - Event: auth.failure | Trace: 25b4bb9a-a34d-4dae-8e39-844727cafff3 | Payload: {'reason': 'Replay attempt detected (nonce reuse)'}
+2026-02-21 11:19:46,060 - INFO - Event: request.received | Trace: dca229a4-dd25-4e49-92d4-5380eb60729a | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:19:46,073 - INFO - Event: auth.failure | Trace: dca229a4-dd25-4e49-92d4-5380eb60729a | Payload: {'reason': 'Replay attempt detected (nonce reuse)'}
+2026-02-21 11:19:46,079 - INFO - Event: request.received | Trace: a462b512-8622-4a1b-9f22-6bdd83954e0f | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:19:46,105 - INFO - Event: auth.failure | Trace: a462b512-8622-4a1b-9f22-6bdd83954e0f | Payload: {'reason': 'Replay attempt detected (nonce reuse)'}
+2026-02-21 11:19:46,133 - INFO - Event: request.received | Trace: c42455c3-accf-4bcb-bc35-4bd218b6aa66 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:19:46,152 - INFO - Event: auth.failure | Trace: c42455c3-accf-4bcb-bc35-4bd218b6aa66 | Payload: {'reason': 'Replay attempt detected (nonce reuse)'}
+2026-02-21 11:31:14,237 - INFO - Event: request.received | Trace: 2251601c-01ba-4c54-bfe2-c7ab182ebc27 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:31:14,296 - INFO - Event: auth.success | Trace: 2251601c-01ba-4c54-bfe2-c7ab182ebc27 | Payload: {'sub': 'service:test', 'nonce': 'c692de26-1568-45f8-9cdc-61e82742281b'}
+2026-02-21 11:31:14,309 - INFO - Event: decision.made | Trace: 2251601c-01ba-4c54-bfe2-c7ab182ebc27 | Payload: {'status': 'allowed', 'trace_id': '2251601c-01ba-4c54-bfe2-c7ab182ebc27', 'identity': 'service:test'}
+2026-02-21 11:31:14,386 - INFO - Event: request.received | Trace: 30a8e5a0-b198-4ffa-91dd-997862d99fff | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:31:14,402 - INFO - Event: auth.failure | Trace: 30a8e5a0-b198-4ffa-91dd-997862d99fff | Payload: {'reason': 'expired'}
+2026-02-21 11:31:14,447 - INFO - Event: request.received | Trace: 7b658e92-d906-4a76-a2ad-132982de8c9b | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:31:14,450 - INFO - Event: auth.failure | Trace: 7b658e92-d906-4a76-a2ad-132982de8c9b | Payload: {'reason': 'Signature verification failed'}
+2026-02-21 11:31:14,526 - INFO - Event: request.received | Trace: 1705f50c-26dd-4e7b-9060-f00db1862847 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:31:14,543 - INFO - Event: auth.success | Trace: 1705f50c-26dd-4e7b-9060-f00db1862847 | Payload: {'sub': 'service:test', 'nonce': 'c0c03f8f-a69f-4701-8286-06954e1ca14a'}
+2026-02-21 11:31:14,559 - INFO - Event: decision.made | Trace: 1705f50c-26dd-4e7b-9060-f00db1862847 | Payload: {'status': 'allowed', 'trace_id': '1705f50c-26dd-4e7b-9060-f00db1862847', 'identity': 'service:test'}
+2026-02-21 11:31:14,587 - INFO - Event: request.received | Trace: b213dad3-0baa-406b-a4cc-e097cce651ac | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:31:14,604 - INFO - Event: auth.failure | Trace: b213dad3-0baa-406b-a4cc-e097cce651ac | Payload: {'reason': 'Replay attempt detected (nonce reuse)'}
+2026-02-21 11:31:14,662 - INFO - Event: request.received | Trace: 7ee7b491-aefa-4ce3-b8dc-f4eb66c063e1 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:31:14,701 - INFO - Event: auth.success | Trace: 7ee7b491-aefa-4ce3-b8dc-f4eb66c063e1 | Payload: {'sub': 'rate-limited-user', 'nonce': '8f75fe11-6eed-44a2-a7bc-689bd210aa12'}
+2026-02-21 11:31:14,726 - INFO - Event: decision.made | Trace: 7ee7b491-aefa-4ce3-b8dc-f4eb66c063e1 | Payload: {'status': 'allowed', 'trace_id': '7ee7b491-aefa-4ce3-b8dc-f4eb66c063e1', 'identity': 'rate-limited-user'}
+2026-02-21 11:31:14,797 - INFO - Event: request.received | Trace: 497ca0ee-d8a1-403c-8f42-73e517505d73 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:31:14,803 - INFO - Event: auth.success | Trace: 497ca0ee-d8a1-403c-8f42-73e517505d73 | Payload: {'sub': 'rate-limited-user', 'nonce': 'ffa3eeda-3776-4bfa-b292-e92e4ace9f3d'}
+2026-02-21 11:31:14,824 - INFO - Event: decision.made | Trace: 497ca0ee-d8a1-403c-8f42-73e517505d73 | Payload: {'status': 'allowed', 'trace_id': '497ca0ee-d8a1-403c-8f42-73e517505d73', 'identity': 'rate-limited-user'}
+2026-02-21 11:31:14,883 - INFO - Event: request.received | Trace: 16fa5b8a-278f-44ff-a1c6-183ea5f23be6 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:31:14,900 - INFO - Event: auth.success | Trace: 16fa5b8a-278f-44ff-a1c6-183ea5f23be6 | Payload: {'sub': 'rate-limited-user', 'nonce': '668e1de0-c9e2-4927-87fa-cf2988d88566'}
+2026-02-21 11:31:14,904 - INFO - Event: decision.made | Trace: 16fa5b8a-278f-44ff-a1c6-183ea5f23be6 | Payload: {'status': 'allowed', 'trace_id': '16fa5b8a-278f-44ff-a1c6-183ea5f23be6', 'identity': 'rate-limited-user'}
+2026-02-21 11:31:14,950 - INFO - Event: request.received | Trace: 78c4f127-06b3-49fc-b77e-f736ab2fa696 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:31:14,955 - INFO - Event: auth.success | Trace: 78c4f127-06b3-49fc-b77e-f736ab2fa696 | Payload: {'sub': 'rate-limited-user', 'nonce': 'e0c80971-67a3-41f1-806b-a40b317828fe'}
+2026-02-21 11:31:14,960 - INFO - Event: decision.made | Trace: 78c4f127-06b3-49fc-b77e-f736ab2fa696 | Payload: {'status': 'allowed', 'trace_id': '78c4f127-06b3-49fc-b77e-f736ab2fa696', 'identity': 'rate-limited-user'}
+2026-02-21 11:31:15,013 - INFO - Event: request.received | Trace: 476e8bee-1d50-41fe-8e14-0ecb1af0d99e | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:31:15,038 - INFO - Event: auth.success | Trace: 476e8bee-1d50-41fe-8e14-0ecb1af0d99e | Payload: {'sub': 'rate-limited-user', 'nonce': '098a91d6-42f8-4bf4-8215-bdbadaef1f76'}
+2026-02-21 11:31:15,044 - INFO - Event: decision.made | Trace: 476e8bee-1d50-41fe-8e14-0ecb1af0d99e | Payload: {'status': 'allowed', 'trace_id': '476e8bee-1d50-41fe-8e14-0ecb1af0d99e', 'identity': 'rate-limited-user'}
+2026-02-21 11:31:15,128 - INFO - Event: request.received | Trace: 17853548-fb9b-4969-bcfd-ab075fd1b5d2 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:31:15,147 - INFO - Event: auth.failure | Trace: 17853548-fb9b-4969-bcfd-ab075fd1b5d2 | Payload: {'reason': 'rate_limit_exceeded'}
+2026-02-21 11:31:15,149 - INFO - Event: auth.failure | Trace: 17853548-fb9b-4969-bcfd-ab075fd1b5d2 | Payload: {'reason': 'Rate limit exceeded'}
+2026-02-21 11:47:59,533 - INFO - Event: request.received | Trace: 228b0354-546e-494a-a806-5c7e35917e81 | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:47:59,561 - INFO - Event: auth.failure | Trace: 228b0354-546e-494a-a806-5c7e35917e81 | Payload: {'reason': 'Invalid header padding'}
+2026-02-21 11:48:31,035 - INFO - Event: request.received | Trace: 9d2666e6-ff3e-4c02-a734-69bfbbdb306a | Payload: {'method': 'POST', 'path': '/enforce'}
+2026-02-21 11:48:31,097 - INFO - Event: auth.success | Trace: 9d2666e6-ff3e-4c02-a734-69bfbbdb306a | Payload: {'sub': 'admin:manual-test', 'nonce': '8e1588b5-1018-49e1-acb2-e7bc12f23c6a'}
+2026-02-21 11:48:31,126 - INFO - Event: decision.made | Trace: 9d2666e6-ff3e-4c02-a734-69bfbbdb306a | Payload: {'status': 'allowed', 'trace_id': '9d2666e6-ff3e-4c02-a734-69bfbbdb306a', 'identity': 'admin:manual-test'}

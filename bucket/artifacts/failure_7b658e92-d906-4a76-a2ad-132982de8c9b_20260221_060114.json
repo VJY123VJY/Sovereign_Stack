@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "trace_id": "7b658e92-d906-4a76-a2ad-132982de8c9b",
+    "category": "failure",
+    "timestamp": "2026-02-21T06:01:14.466273+00:00Z"
+  },
+  "data": {
+    "reason": "Signature verification failed"
+  }
+}

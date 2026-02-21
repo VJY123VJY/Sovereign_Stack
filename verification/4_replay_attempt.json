@@ -1,0 +1,9 @@
+{
+  "scenario": "4_replay_attempt",
+  "status_code": 401,
+  "response": {
+    "detail": "Replay attempt detected (nonce reuse)"
+  },
+  "duration": 0.05639386177062988,
+  "success": true
+}

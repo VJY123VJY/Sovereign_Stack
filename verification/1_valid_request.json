@@ -1,0 +1,11 @@
+{
+  "scenario": "1_valid_request",
+  "status_code": 200,
+  "response": {
+    "status": "allowed",
+    "trace_id": "2251601c-01ba-4c54-bfe2-c7ab182ebc27",
+    "identity": "service:test"
+  },
+  "duration": 0.09176349639892578,
+  "success": true
+}

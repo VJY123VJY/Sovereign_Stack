@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "trace_id": "a462b512-8622-4a1b-9f22-6bdd83954e0f",
+    "category": "failure",
+    "timestamp": "2026-02-21T05:49:46.108742+00:00Z"
+  },
+  "data": {
+    "reason": "Replay attempt detected (nonce reuse)"
+  }
+}

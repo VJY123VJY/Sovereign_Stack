@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-02-21T05:49:46.073393+00:00Z",
+  "event_type": "auth.failure",
+  "source": "bridge",
+  "trace_id": "dca229a4-dd25-4e49-92d4-5380eb60729a",
+  "payload": {
+    "reason": "Replay attempt detected (nonce reuse)"
+  }
+}

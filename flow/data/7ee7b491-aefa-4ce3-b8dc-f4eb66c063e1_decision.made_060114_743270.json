@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-02-21T06:01:14.726906+00:00Z",
+  "event_type": "decision.made",
+  "source": "bridge",
+  "trace_id": "7ee7b491-aefa-4ce3-b8dc-f4eb66c063e1",
+  "payload": {
+    "status": "allowed",
+    "trace_id": "7ee7b491-aefa-4ce3-b8dc-f4eb66c063e1",
+    "identity": "rate-limited-user"
+  }
+}

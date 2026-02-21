@@ -1,0 +1,9 @@
+{
+  "scenario": "3_tampered_jwt",
+  "status_code": 401,
+  "response": {
+    "detail": "Signature verification failed"
+  },
+  "duration": 0.02138352394104004,
+  "success": true
+}

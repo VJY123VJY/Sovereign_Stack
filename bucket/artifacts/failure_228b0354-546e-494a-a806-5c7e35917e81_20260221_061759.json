@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "trace_id": "228b0354-546e-494a-a806-5c7e35917e81",
+    "category": "failure",
+    "timestamp": "2026-02-21T06:17:59.563741+00:00Z"
+  },
+  "data": {
+    "reason": "Invalid header padding"
+  }
+}
